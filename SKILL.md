@@ -29,7 +29,9 @@ Details and limits: `references/findings.md`.
 ## Workflow
 
 Run scripts with `python <skill>/scripts/<name>.py`; each has `--help`. Work in the user's project folder, not in the skill.
-First time on a machine: `check_env.py`.
+If `<skill>/.venv` exists, use its Python instead of `python`
+(`.venv/Scripts/python.exe` on Windows, `.venv/bin/python` elsewhere): the installer puts the packages there.
+First time on a machine: `check_env.py`; if something is missing, offer to run `install.py`.
 
 **1. Settle the idea.** You need clips, a song, and one sentence saying what the viewer should feel about whom ("nobody
 believed in him, then this"). If clips or song are missing, ask. Otherwise choose sensible defaults, state them, and go:
